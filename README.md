@@ -63,8 +63,8 @@ One dataset, five days, one lab; labeling errors and a duplicated column (`Fwd H
 
 | Member | Contribution |
 |---|---|
-| slatni ferdaows | data cleaning, split, Logistic Regression, report sections 1 to 4 |
-| khouloud bahri & eya rabhi |  Random Forest, XGBoost, SHAP, audit, stability |
+| Slatni Ferdaows | data cleaning, split, Logistic Regression, report sections 1 to 4 |
+| Khouloud bahri & Eya rabhi |  Random Forest, XGBoost, SHAP, audit, stability |
 
 
 ## References
