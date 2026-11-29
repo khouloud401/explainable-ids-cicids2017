@@ -1,0 +1,12 @@
+*.csv
+!results/*.csv
+*.pcap
+*.pcapng
+*.zip
+*.joblib
+GeneratedLabelledFlows/
+TrafficLabelling/
+data/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
